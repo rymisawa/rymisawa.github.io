@@ -9,6 +9,8 @@
 * { box-sizing: border-box; }
 body { margin: 0; }
 main { max-width: 860px; margin: 56px auto; padding: 0 28px; }
+.language-switch { display: flex; justify-content: flex-end; margin-bottom: 16px; font-size: 14px; }
+html[lang="ja"] { font-family: Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 a:hover { color: #666; }
 a:focus-visible { outline: 2px solid #555; outline-offset: 4px; }
@@ -48,7 +50,7 @@ footer { border-top: 1px solid #ccc; margin-top: 40px; padding-top: 12px; color:
 }
 @media print {
   main { max-width: none; margin: 0; padding: 0; }
-  nav, .skip-link { display: none; }
+  nav, .skip-link, .language-switch { display: none; }
   a { text-decoration: none; }
   .publications li, .cv-list > div { break-inside: avoid; }
 }
