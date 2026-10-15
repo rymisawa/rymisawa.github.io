@@ -16,7 +16,7 @@ Then open <http://localhost:8000>.
 
 ## Edit
 
-- `index.html`: affiliation, education, awards, funding, invited talks, and publications.
+- `index.html`: affiliation, education, awards, fellowships, funding, invited talks, and publications.
 - `styles.css`: colors, typography, and responsive layouts.
 - `favicon.svg`: browser icon.
 
