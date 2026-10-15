@@ -1,0 +1,54 @@
+:root {
+  color-scheme: light;
+  font-family: Arial, Helvetica, sans-serif;
+  color: #111;
+  background: #fff;
+  font-size: 16px;
+  line-height: 1.65;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 860px; margin: 56px auto; padding: 0 28px; }
+a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+a:hover { color: #666; }
+a:focus-visible { outline: 2px solid #555; outline-offset: 4px; }
+h1 { font-size: 30px; line-height: 1.3; font-weight: 500; margin: 0 0 20px; }
+h1 span { font-size: 20px; color: #666; margin-left: 12px; white-space: nowrap; }
+header p { margin: 10px 0; }
+nav { display: flex; flex-wrap: wrap; gap: 24px; margin-top: 24px; }
+section { margin-top: 38px; scroll-margin-top: 24px; }
+h2 { font-size: 20px; font-weight: 500; border-bottom: 1px solid #ccc; padding-bottom: 6px; margin: 0 0 20px; }
+.cv-list { margin: 0; }
+.cv-list > div { display: grid; grid-template-columns: 190px 1fr; gap: 20px; margin-bottom: 16px; }
+dt { color: #555; }
+dd { margin: 0; }
+.secondary { color: #555; }
+.publications { padding-left: 28px; margin: 0; }
+.publications li { padding-left: 6px; margin-bottom: 26px; }
+.publications p { margin: 4px 0; }
+.paper-title { font-weight: 600; }
+.paper-title a { text-decoration: none; }
+.paper-title a:hover { text-decoration: underline; }
+.authors, .citation { font-size: 14px; }
+.authors { color: #444; }
+strong { color: #111; font-weight: 600; }
+.citation a { display: inline; overflow-wrap: anywhere; }
+sub { font-size: .75em; }
+footer { border-top: 1px solid #ccc; margin-top: 40px; padding-top: 12px; color: #666; font-size: 12px; }
+.skip-link { position: absolute; left: 12px; top: -80px; background: #fff; padding: 8px; }
+.skip-link:focus { top: 8px; }
+@media (max-width: 600px) {
+  main { margin: 30px auto; padding: 0 20px; }
+  h1 { font-size: 27px; }
+  h1 span { font-size: 18px; }
+  .cv-list > div { grid-template-columns: 1fr; gap: 3px; }
+  nav { gap: 20px; }
+  .publications { padding-left: 23px; }
+  .publications li { padding-left: 3px; }
+}
+@media print {
+  main { max-width: none; margin: 0; padding: 0; }
+  nav, .skip-link { display: none; }
+  a { text-decoration: none; }
+  .publications li, .cv-list > div { break-inside: avoid; }
+}
