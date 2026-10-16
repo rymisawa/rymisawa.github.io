@@ -19,7 +19,7 @@ Then open <http://localhost:8000>.
 - `index.html`: affiliation, education, awards, fellowships, funding, invited talks, and publications.
 - `ja.html`: Japanese version, linked from the top right of the English page.
 - `styles.css`: shared colors, typography, and responsive layouts for both languages.
-- `favicon.svg`: browser icon.
+- `favicon.png`: browser icon.
 
 Education and the award are based on the supplied CV. The current Ph.D. student
 affiliation and the original seven publication entries are based on the public
