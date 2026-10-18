@@ -18,7 +18,8 @@ html[lang="ja"] {
   --sans: Arial, "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
 }
 .language-switch, nav, dt, .profile-links { font-family: var(--sans); font-size: 14px; }
-.language-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 36px; min-height: 36px; font-size: 26px; line-height: 1; text-decoration: none; }
+.language-switch a { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; line-height: 1; text-decoration: none; }
+.language-switch img { display: block; width: 36px; height: auto; box-shadow: 0 0 0 1px #ddd; }
 a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 a:hover { color: #666; }
 a:focus-visible { outline: 2px solid #555; outline-offset: 4px; }
