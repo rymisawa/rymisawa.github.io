@@ -28,8 +28,9 @@ through its public API. Preprints are labeled explicitly. This is a static
 snapshot; edit `index.html` to update the list. The M.Eng. completion in March
 2026 and Ph.D. start in April 2026 were confirmed by Ryo Misawa. Funding periods
 were supplied by Ryo Misawa; agency and program names were checked against their
-official websites. The eighth publication, “Observation of g-wave altermagnetic
-multipole,” was added from <https://arxiv.org/abs/2609.01969>.
+official websites. The eighth publication, “Electric and magnetic multipoles in g-wave altermagnet
+CrSb,” was added from <https://arxiv.org/abs/2609.01969>. Its revised title and
+Nature, in press status were supplied by Ryo Misawa.
 
 ## GitHub Pages
 
